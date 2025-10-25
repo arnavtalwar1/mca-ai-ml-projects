@@ -1,0 +1,9 @@
+Netflix: https://www.kaggle.com/shivamb/netflix-shows
+IPL: https://www.kaggle.com/manasgarg/ipl
+Ecommerce: https://www.kaggle.com/datasets/vijayuv/onlineretail
+Student Scores: https://www.kaggle.com/datasets/srivatsanrao/student-performance-dataset
+Loan Default: https://www.kaggle.com/datasets/itsmesunil/bank-loan-modelling
+Telco Churn: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+Fake News: https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset
+Dogs vs Cats: https://www.kaggle.com/c/dogs-vs-cats/data
+Amazon Reviews: https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
